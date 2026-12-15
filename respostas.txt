@@ -1,0 +1,41 @@
+horario
+funcionamento
+abre
+aberto
+fecha
+fechado
+atendimento
+RESPOSTA
+O horario de funcionamento e das 9h as 18h, de segunda a sexta-feira.
+
+pagamento
+pix
+dinheiro
+cartao
+boleto
+RESPOSTA
+Aceitamos pagamentos por Pix, dinheiro, cartao de credito e debito, alem de boleto.
+
+troca
+trocar
+substituir
+tamanho
+produto
+RESPOSTA
+Para solicitar uma troca de produto ou tamanho, procure nosso atendimento com o comprovante da compra.
+
+devolucao
+devolver
+reembolso
+estorno
+cancelar
+RESPOSTA
+Para solicitar uma devolucao ou reembolso, entre em contato com nosso atendimento e informe os dados da compra.
+
+prazo
+politica
+feriado
+sabado
+domingo
+RESPOSTA
+Os prazos e horarios de atendimento podem variar aos sabados, domingos e feriados, conforme nossa politica de funcionamento.
